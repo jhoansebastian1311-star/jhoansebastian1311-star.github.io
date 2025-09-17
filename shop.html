@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <title>Tienda &mdash; TITAN SHOPPING</title>
+    <link rel="icon" type="image/x-icon" href="https://assets.squarespace.com/universal/default-favicon.ico"/>
+    <meta name="description" content="Explora nuestra colección de calzado deportivo de alta calidad." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400;1,700&family=Epilogue:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-primary: #1a1a1a;
+        --color-secondary: #f4f4f4;
+        --color-accent-red: #f82736;
+        --color-text-light: #ffffff;
+        --color-text-dark: #333333;
+        --color-bg-light: #ffffff;
+      }
+      body { font-family: 'Poppins', sans-serif; background-color: var(--color-bg-light); color: var(--color-text-dark); margin: 0; }
+      .header { background-color: var(--color-bg-light); padding: 2vw; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; }
+      .header-title a { color: var(--color-text-dark); text-decoration: none; font-weight: 700; font-size: 2em; display: flex; align-items: center; }
+      .header-logo { height: 70px; }
+      .header-nav-list { display: flex; list-style: none; gap: 20px; margin: 0; padding: 0; }
+      .header-nav-item a { color: var(--color-text-dark); text-decoration: none; font-weight: 400; padding: 10px 15px; transition: color 0.3s ease; }
+      .header-nav-item.active a { color: var(--color-accent-red); font-weight: 700; }
+      .main-content { padding: 4vw; max-width: 1400px; margin: 0 auto; }
+      .shop-title h1 { text-align: center; font-size: 3em; margin-bottom: 40px; }
+      .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 30px; }
+      .product-item-link { text-decoration: none; color: inherit; }
+      .product-card { background-color: #fff; border: 1px solid #eee; border-radius: 8px; overflow: hidden; transition: box-shadow 0.3s ease, transform 0.3s ease; }
+      .product-card:hover { box-shadow: 0 8px 16px rgba(0,0,0,0.1); transform: translateY(-5px); }
+      .product-image-wrapper { background-color: var(--color-secondary); padding: 0px; }
+      .product-card img { width: 100%; display: block; aspect-ratio: 1 / 1; object-fit: contain; }
+      .product-info { padding: 20px; text-align: left; }
+      .product-card h3 { font-size: 1.2em; font-weight: 600; margin: 0 0 8px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .product-card .price { font-size: 1.1em; font-weight: 700; color: var(--color-accent-red); }
+      .footer { background-color: var(--color-primary); color: var(--color-secondary); padding: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+      .footer-section h4 { color: var(--color-accent-red); margin-bottom: 10px; }
+      .footer-section p, .footer-section a { color: var(--color-secondary); text-decoration: none; line-height: 1.5; }
+      .fade-in-section { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+      .fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+  </head>
+  <body>
+    <div id="siteWrapper">
+      <header class="header">
+        <div class="header-title"> <a href="index.html"> <img src="images/titan 2.jpg" alt="TITAN SHOPPING Logo" class="header-logo"> </a> </div>
+        <nav class="header-nav">
+          <ul class="header-nav-list">
+            <li class="header-nav-item active"><a href="shop.html">Tienda</a></li>
+            <li class="header-nav-item"><a href="#">Categoría</a></li>
+            <li class="header-nav-item"><a href="about.html">Acerca de</a></li>
+            <li class="header-nav-item"><a href="contact.html">Contacto</a></li>
+            <li class="header-nav-item"><a href="cart.html">Carrito (0)</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main class="main-content">
+        <div class="shop-title fade-in-section"> <h1>Tienda</h1> </div>
+          <div class="product-grid fade-in-section">
+              <a href="products/adidas-campus-80s.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/adidas-campus-80s.png" alt="Adidas Campus 80s"></div><div class="product-info"><h3>Adidas Campus 80s</h3><div class="price">COP 295.000</div></div></div></a>
+              <a href="products/adidas-superstar.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/adidas-superstar.png" alt="Adidas Superstar"></div><div class="product-info"><h3>Adidas Superstar</h3><div class="price">COP 310.000</div></div></div></a>
+              <a href="products/adidas-samba-og.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/adidas-samba-og.png" alt="Adidas Samba OG"></div><div class="product-info"><h3>Adidas Samba OG</h3><div class="price">COP 320.000</div></div></div></a>
+              <a href="products/adidas-superstar-black.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/adidas-superstar-black.png" alt="Adidas Superstar black"></div><div class="product-info"><h3>Adidas Superstar black</h3><div class="price">COP 315.000</div></div></div></a>
+              <a href="products/air-jordan-1-high-mocha.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/air-jordan-1-high-mocha.png" alt="Air Jordan 1 High Mocha"></div><div class="product-info"><h3>Air Jordan 1 High Mocha</h3><div class="price">COP 280.000</div></div></div></a>
+              <a href="products/air-jordan-1-high-chicago.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/air-jordan-1-high-chicago.png" alt="Air Jordan 1 High Chicago"></div><div class="product-info"><h3>Air Jordan 1 High Chicago</h3><div class="price">COP 255.000</div></div></div></a>
+              <a href="products/air-jordan-3-white-cement.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/air-jordan-3-white-cement.png" alt="Air Jordan 3 White Cement"></div><div class="product-info"><h3>Air Jordan 3 White Cement</h3><div class="price">COP 265.000</div></div></div></a>
+              <a href="products/air-jordan-1-mid-light-smoke-grey.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/air-jordan-1-mid-light-smoke-grey.png" alt="Air Jordan 1 Mid Light Smoke Grey"></div><div class="product-info"><h3>Air Jordan 1 Mid Light Smoke Grey</h3><div class="price">COP 240.000</div></div></div></a>
+              <a href="products/grey-new-balance-550.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/grey-new-balance-550.png" alt="grey New Balance 550"></div><div class="product-info"><h3>grey New Balance 550</h3><div class="price">COP 305.000</div></div></div></a>
+              <a href="products/black-puma-suede-classic.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/black-puma-suede-classic.png" alt="black Puma Suede Classic"></div><div class="product-info"><h3>black Puma Suede Classic</h3><div class="price">COP 225.000</div></div></div></a>
+              <a href="products/blue-adidas-spezial.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/blue-adidas-spezial.png" alt="blue Adidas Spezial"></div><div class="product-info"><h3>blue Adidas Spezial</h3><div class="price">COP 275.000</div></div></div></a>
+              <a href="products/blue-adidas-forum-low.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/blue-adidas-forum-low.png" alt="blue Adidas Forum Low"></div><div class="product-info"><h3>blue Adidas Forum Low</h3><div class="price">COP 290.000</div></div></div></a>
+              <a href="products/blue-adidas-gazelle.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/blue-adidas-gazelle.png" alt="blue Adidas Gazelle"></div><div class="product-info"><h3>blue Adidas Gazelle</h3><div class="price">COP 260.000</div></div></div></a>
+              <a href="products/air-jordan-4-military-black.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/air-jordan-4-military-black.png" alt="Air Jordan 4 Military Black"></div><div class="product-info"><h3>Air Jordan 4 Military Black</h3><div class="price">COP 285.000</div></div></div></a>
+              <a href="products/green-nike-blazer-low-77.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/green-nike-blazer-low-77.png" alt="green Nike Blazer Low '77"></div><div class="product-info"><h3>green Nike Blazer Low '77</h3><div class="price">COP 245.000</div></div></div></a>
+              <a href="products/black-converse-chuck-70-high.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/black-converse-chuck-70-high.png" alt="black Converse Chuck 70 High"></div><div class="product-info"><h3>black Converse Chuck 70 High</h3><div class="price">COP 230.000</div></div></div></a>
+              <a href="products/air-jordan-4-bred.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/air-jordan-4-bred.png" alt="Air Jordan 4 Bred"></div><div class="product-info"><h3>Air Jordan 4 Bred</h3><div class="price">COP 315.000</div></div></div></a>
+              <a href="products/converse-one-star-pro.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/converse-one-star-pro.png" alt="Converse One Star Pro"></div><div class="product-info"><h3>Converse One Star Pro</h3><div class="price">COP 215.000</div></div></div></a>
+              <a href="products/new-balance-2002r-in-rain-cloud.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/new-balance-2002r-in-rain-cloud.png" alt="New Balance 2002R in Rain Cloud"></div><div class="product-info"><h3>New Balance 2002R in Rain Cloud</h3><div class="price">COP 300.000</div></div></div></a>
+              <a href="products/new-balance-550.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/new-balance-550.png" alt="New Balance 550"></div><div class="product-info"><h3>New Balance 550</h3><div class="price">COP 310.000</div></div></div></a>
+              <a href="products/nike-dunk-low-panda.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-dunk-low-panda.png" alt="Nike Dunk Low Panda"></div><div class="product-info"><h3>Nike Dunk Low Panda</h3><div class="price">COP 320.000</div></div></div></a>
+              <a href="products/nike-blazer-mid-77.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-blazer-mid-77.png" alt="Nike Blazer Mid '77"></div><div class="product-info"><h3>Nike Blazer Mid '77</h3><div class="price">COP 270.000</div></div></div></a>
+              <a href="products/new-balance-550-red.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/new-balance-550-red.png" alt="New Balance 550 red"></div><div class="product-info"><h3>New Balance 550 red</h3><div class="price">COP 295.000</div></div></div></a>
+              <a href="products/new-balance-990v5.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/new-balance-990v5.png" alt="New Balance 990v5"></div><div class="product-info"><h3>New Balance 990v5</h3><div class="price">COP 280.000</div></div></div></a>
+              <a href="products/nike-dunk-low-michigan-state.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-dunk-low-michigan-state.png" alt="Nike Dunk Low Michigan State"></div><div class="product-info"><h3>Nike Dunk Low Michigan State</h3><div class="price">COP 305.000</div></div></div></a>
+              <a href="products/new-balance-1906r.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/new-balance-1906r.png" alt="New Balance 1906R"></div><div class="product-info"><h3>New Balance 1906R</h3><div class="price">COP 290.000</div></div></div></a>
+              <a href="products/nike-cortez.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-cortez.png" alt="Nike Cortez"></div><div class="product-info"><h3>Nike Cortez</h3><div class="price">COP 250.000</div></div></div></a>
+              <a href="products/nike-air-force-1.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-air-force-1.png" alt="Nike Air Force 1"></div><div class="product-info"><h3>Nike Air Force 1</h3><div class="price">COP 285.000</div></div></div></a>
+              <a href="products/vans-slip-on.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/vans-slip-on.png" alt="Vans Slip-On"></div><div class="product-info"><h3>Vans Slip-On</h3><div class="price">COP 195.000</div></div></div></a>
+              <a href="products/white-reebok-classic-leather.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/white-reebok-classic-leather.png" alt="white Reebok Classic Leather"></div><div class="product-info"><h3>white Reebok Classic Leather</h3><div class="price">COP 220.000</div></div></div></a>
+              <a href="products/nike-dunk-low-syracuse.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-dunk-low-syracuse.png" alt="Nike Dunk Low Syracuse"></div><div class="product-info"><h3>Nike Dunk Low Syracuse</h3><div class="price">COP 310.000</div></div></div></a>
+              <a href="products/vans-old-skool.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/vans-old-skool.png" alt="Vans Old Skool"></div><div class="product-info"><h3>Vans Old Skool</h3><div class="price">COP 205.000</div></div></div></a>
+              <a href="products/nike-dunk-low-unc.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/nike-dunk-low-unc.png" alt="Nike Dunk Low UNC"></div><div class="product-info"><h3>Nike Dunk Low UNC</h3><div class="price">COP 315.000</div></div></div></a>
+              <a href="products/white-reebok-club-c-85.html" class="product-item-link"><div class="product-card"><div class="product-image-wrapper"><img src="images/white-reebok-club-c-85.png" alt="white Reebok Club C 85"></div><div class="product-info"><h3>white Reebok Club C 85</h3><div class="price">COP 235.000</div></div></div></a>
+          </div>
+      </main>
+      <footer class="footer">
+        <div class="footer-section">
+          <h3>TITAN SHOPPING</h3>
+          <p>Sogamoso-Boyaca<br>Calle 14 12-13 local 104<br><br>jmrp1322@gmail.com<br>(321) 243-8805</p>
+        </div>
+        <div class="footer-section">
+          <h4>Horario</h4>
+          <p>Lunes–Viernes<br>9 a. m. – 8 p. m.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Síguenos</h4>
+          <p>
+            <a href="http://facebook.com" target="_blank">Facebook</a><br>
+            <a href="http://instagram.com" target="_blank">Instagram</a><br>
+            <a href="http://twitter.com" target="_blank">Twitter</a>
+          </p>
+        </div>
+      </footer>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+          const sections = document.querySelectorAll('.fade-in-section');
+          const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+              }
+            });
+          }, { threshold: 0.1 });
+          sections.forEach(section => { observer.observe(section); });
+        });
+      </script>
+  </body>
+</html>

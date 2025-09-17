@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adidas Campus 80s &mdash; TITAN SHOPPING</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700&family=Epilogue:ital,wght@0,500;0,700&display=swap" rel="stylesheet">
+    <style>
+      :root{--color-primary:#1a1a1a;--color-secondary:#f4f4f4;--color-accent-red:#f82736;--color-text-light:#ffffff;--color-text-dark:#333333;--color-bg-light:#ffffff}
+      body{font-family:'Poppins',sans-serif;margin:0}
+      .header{background-color:var(--color-bg-light);padding:2vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd}
+      .header-title a{color:var(--color-text-dark);text-decoration:none;font-weight:700;font-size:2em;display:flex;align-items:center}
+      .header-logo{height:70px}
+      .header-nav-list{display:flex;list-style:none;gap:20px;padding:0;margin:0;}
+      .header-nav-item a{color:var(--color-text-dark);text-decoration:none}
+      .product-container{display:flex;flex-wrap:wrap;max-width:1200px;margin:4vw auto;padding:20px;gap:40px}
+      .product-image,.product-details{flex:1;min-width:300px}
+      .product-image img{width:100%;border-radius:10px;background-color:var(--color-secondary)}
+      .product-details h1{font-size:2.5em;margin-top:0;margin-bottom:10px}
+      .product-details .price{font-size:1.8em;color:var(--color-accent-red);font-weight:700;margin-bottom:20px}
+      .product-details p{line-height:1.6;margin-bottom:30px}
+      
+      .btn-whatsapp {
+        background-color: #25D366;
+        color: var(--color-text-light);
+        padding: 12px 24px;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: 700;
+        font-family: 'Poppins', sans-serif;
+        text-transform: uppercase;
+        font-size: 1em;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .btn-whatsapp:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      }
+      
+      /* --- CORRECCIÓN APLICADA AQUÍ --- */
+      .btn-whatsapp .whatsapp-icon-container {
+        background-color: #ffffff;
+        border-radius: 50%;
+        width: 28px;
+        height: 28px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+      }
+      .btn-whatsapp svg {
+        width: 20px;
+        height: 20px;
+        fill: #25D366; /* Se asegura de que el ícono sea verde */
+      }
+      
+      .size-selector-container{margin-bottom:30px}.size-selector-container h4{font-family:'Epilogue',sans-serif;margin:0 0 15px 0;font-size:1.1em;color:var(--color-text-dark)}.size-selector{display:flex;flex-wrap:wrap;gap:10px}.size-selector input[type="radio"]{display:none}.size-selector label{border:1px solid #ddd;padding:8px 16px;border-radius:5px;cursor:pointer;font-weight:600;transition:all .2s ease-in-out}.size-selector label:hover{border-color:var(--color-primary);background-color:#f0f0f0}.size-selector input[type="radio"]:checked+label{background-color:var(--color-primary);color:var(--color-text-light);border-color:var(--color-primary);transform:scale(1.05);box-shadow:0 4px 10px rgba(0,0,0,.1)}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-title"> <a href="../index.html"> <img src="../images/titan 2.jpg" alt="TITAN SHOPPING Logo" class="header-logo"> </a> </div>
+        <nav class="header-nav">
+            <ul class="header-nav-list">
+                <li class="header-nav-item"><a href="../shop.html">Tienda</a></li>
+                <li class="header-nav-item"><a href="#">Categoría</a></li>
+                <li class="header-nav-item"><a href="../about.html">Acerca de</a></li>
+                <li class="header-nav-item"><a href="../contact.html">Contacto</a></li>
+                <li class="header-nav-item"><a href="../cart.html">Carrito (0)</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="product-container">
+            <div class="product-image">
+                <img src="../images/adidas-campus-80s.png" alt="Adidas Campus 80s" id="product-image">
+            </div>
+            <div class="product-details">
+                <h1 id="product-name">Adidas Campus 80s</h1>
+                <div class="price">COP 295.000</div>
+                <p>Un ícono atemporal que nació en las canchas de baloncesto. Confeccionados en gamuza de primera calidad, estos tenis ofrecen un estilo retro y una comodidad inigualable para el día a día.</p>
+                <div class="size-selector-container">
+                    <h4>Selecciona tu talla:</h4>
+                    <div class="size-selector">
+                        <input type="radio" id="size-34" name="size" value="34"><label for="size-34">34</label>
+                        <input type="radio" id="size-35" name="size" value="35"><label for="size-35">35</label>
+                        <input type="radio" id="size-36" name="size" value="36"><label for="size-36">36</label>
+                        <input type="radio" id="size-37" name="size" value="37"><label for="size-37">37</label>
+                        <input type="radio" id="size-38" name="size" value="38"><label for="size-38">38</label>
+                        <input type="radio" id="size-39" name="size" value="39"><label for="size-39">39</label>
+                        <input type="radio" id="size-40" name="size" value="40"><label for="size-40">40</label>
+                        <input type="radio" id="size-41" name="size" value="41"><label for="size-41">41</label>
+                        <input type="radio" id="size-42" name="size" value="42"><label for="size-42">42</label>
+                    </div>
+                </div>
+                
+                <button class="btn-whatsapp" onclick="pedirPorWhatsApp()">
+                    <span class="whatsapp-icon-container">
+                        <svg viewBox="0 0 24 24"><path d="M12.04 2.01C6.58 2.01 2.13 6.46 2.13 11.92C2.13 13.66 2.62 15.34 3.51 16.8L2.2 21.85L7.42 20.59C8.84 21.42 10.42 21.88 12.04 21.88C17.5 21.88 21.95 17.43 21.95 11.97C21.95 6.51 17.5 2.01 12.04 2.01M12.04 20.13C10.59 20.13 9.18 19.71 7.96 18.93L7.61 18.72L3.77 19.83L4.9 16.1L4.68 15.75C3.83 14.4 3.38 12.87 3.38 11.23C3.38 7.34 7.29 3.43 12.04 3.43C16.79 3.43 20.7 7.34 20.7 11.97C20.7 16.6 16.79 20.13 12.04 20.13M17.44 14.54C17.24 14.99 16.29 15.54 15.96 15.59C15.63 15.63 15.18 15.64 14.85 15.49C14.52 15.34 13.68 15.06 12.71 14.16C11.53 13.08 10.83 11.72 10.66 11.41C10.48 11.1 10.49 10.87 10.65 10.71C10.8 10.54 10.99 10.3 11.18 10.11C11.33 9.95 11.43 9.83 11.53 9.68C11.62 9.53 11.57 9.38 11.52 9.28C11.47 9.18 11.02 8.04 10.82 7.59C10.62 7.14 10.42 7.19 10.27 7.19C10.12 7.19 9.87 7.19 9.67 7.19C9.47 7.19 9.14 7.29 8.87 7.56C8.6 7.83 7.96 8.41 7.96 9.54C7.96 10.67 8.88 11.75 9.03 11.9C9.18 12.05 10.41 14.04 12.33 14.83C14.24 15.62 14.84 15.33 15.24 15.28C15.64 15.23 16.58 14.69 16.78 14.14C16.98 13.59 16.98 13.14 16.93 13.04C16.88 12.94 16.73 12.89 16.53 12.79C16.33 12.69 17.64 14.09 17.44 14.54Z"></path></svg>
+                    </span>
+                    <span>Pedir por WhatsApp</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+      function pedirPorWhatsApp() {
+        const tuNumeroDeTelefono = "573212438805";
+        const nombreProducto = document.getElementById('product-name').innerText;
+        const tallaSeleccionada = document.querySelector('input[name="size"]:checked');
+        if (!tallaSeleccionada) {
+          alert("Por favor, selecciona una talla antes de hacer tu pedido.");
+          return;
+        }
+        const talla = tallaSeleccionada.value;
+        const mensaje = `Hola, estoy interesado en comprar el producto ${nombreProducto} en talla ${talla}.`;
+        const enlaceWhatsApp = `https://wa.me/${tuNumeroDeTelefono}?text=${encodeURIComponent(mensaje)}`;
+        window.open(enlaceWhatsApp, '_blank');
+      }
+    </script>
+</body>
+</html>
